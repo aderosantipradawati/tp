@@ -35,6 +35,16 @@ dependencies:
   # Use with the CupertinoIcons class for iOS style icons.
   cupertino_icons: ^1.0.8
 
+  # Decodes/encodes JPEG/PNG bytes into raw pixel data (and back) so the
+  # filter engine can work on a plain pixel buffer regardless of source.
+  image: ^4.2.0
+
+  # Lets the user pick a photo from gallery or take one with the camera.
+  # Swap this out later for the `camera` package when we build the live
+  # capture + instant-print workflow -- this is just the fastest way to
+  # get real photos into the engine for now.
+  image_picker: ^1.1.2
+
 dev_dependencies:
   flutter_test:
     sdk: flutter
